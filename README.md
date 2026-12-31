@@ -1,4 +1,3 @@
-[EXP-1-FILE-HANDLING-FUNCTIONS.md](https://github.com/user-attachments/files/37057082/EXP-1-FILE-HANDLING-FUNCTIONS.md)
 # EXPERIMENT 1: FILE HANDLING FUNCTIONS
 ### NAME: SHANMUGAVEL RM
 ### REGISTER NUMBER: 212222230142
@@ -59,12 +58,8 @@ int main(void)
 ```
 
 ## OUTPUT
+<img width="840" height="161" alt="exp1-output" src="https://github.com/user-attachments/assets/293922b8-03dc-4353-9ac8-57a59cdfd9e8" />
 
-```text
-Contents of the file:
-Welcome to Advanced C Programming.
-File Handling Functions in C.
-```
 
 ![Experiment 1 output](images/exp1-output.png)
 
