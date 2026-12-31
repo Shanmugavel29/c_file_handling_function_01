@@ -61,7 +61,5 @@ int main(void)
 <img width="840" height="161" alt="exp1-output" src="https://github.com/user-attachments/assets/293922b8-03dc-4353-9ac8-57a59cdfd9e8" />
 
 
-![Experiment 1 output](images/exp1-output.png)
-
 ## RESULT
 Thus, the C program for file handling functions was successfully compiled and executed.
